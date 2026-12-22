@@ -1,0 +1,3 @@
+-r requirements-app.txt
+mlflow==3.18.1
+pytest==9.2.0

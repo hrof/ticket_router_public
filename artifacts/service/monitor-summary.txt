@@ -1,0 +1,22 @@
+{
+  "requests": 24,
+  "versions": {
+    "v2": 24
+  },
+  "statuses": {
+    "200": 21,
+    "422": 3
+  },
+  "share_5xx": 0.0,
+  "latency_ms_median": 574.75,
+  "latency_ms_p95": 654.8,
+  "categories": {
+    "billing": 6,
+    "tech_issue": 2,
+    "equipment": 4,
+    "account": 2,
+    "contract": 3,
+    "other": 4
+  },
+  "share_other": 0.19
+}

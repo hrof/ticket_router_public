@@ -1,0 +1,25 @@
+name: ci
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest
+
+      # Модели в CI нет, поэтому gate проверяет ответы, сохранённые в репозитории
+      - name: Quality gate
+        if: hashFiles('artifacts/eval/v2/predictions.jsonl') != ''
+        run: python -m pipeline.validate --config configs/v2.yaml
+
+      - run: docker build -t ticket-router:ci .
+      - name: Smoke test
+        run: |
+          docker run -d --name ticket-router -p 8000:8000 -e LLM_BACKEND=fake ticket-router:ci
+          curl --silent --fail --retry 10 --retry-delay 1 --retry-all-errors localhost:8000/health
+          python scripts/smoke.py v2

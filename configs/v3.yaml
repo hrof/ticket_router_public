@@ -1,0 +1,7 @@
+version: v3
+model: Qwen/Qwen3-8B
+llm_url: http://localhost:8001
+prompt_file: prompts/v2.yaml
+temperature: 0.0
+seed: 42
+max_tokens: 120

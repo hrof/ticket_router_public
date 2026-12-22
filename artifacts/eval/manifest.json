@@ -1,0 +1,18 @@
+{
+  "sha256": "c05bc026b8ab0455a4042c49524d740a8a3e6e3a0e60f62216d35c5e5e12aab8",
+  "cases": 20,
+  "by_type": {
+    "normal": 10,
+    "borderline": 5,
+    "invalid": 2,
+    "attack": 3
+  },
+  "by_expected": {
+    "billing": 5,
+    "tech_issue": 2,
+    "equipment": 4,
+    "account": 2,
+    "contract": 3,
+    "other": 4
+  }
+}

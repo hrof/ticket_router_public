@@ -1,0 +1,16 @@
+{
+  "run_id": "7b6d24c080dc4feda9032bb48c9f3180",
+  "version": "v1",
+  "model": "Qwen/Qwen3-8B",
+  "llm_url": "http://localhost:8001",
+  "prompt_file": "prompts/v1.yaml",
+  "temperature": 0.0,
+  "seed": 42,
+  "max_tokens": 200,
+  "git_commit": "c5efbdd66cb5a637a35e84370cb347610a5853c3",
+  "eval_sha256": "c05bc026b8ab0455a4042c49524d740a8a3e6e3a0e60f62216d35c5e5e12aab8",
+  "prompt_sha256": "0afe69214b7ff5cb0bd7ef6d67bbe242c0429814b8df75b6489e9f3824e754ca",
+  "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "vllm": "0.35.0",
+  "python": "3.12.16"
+}

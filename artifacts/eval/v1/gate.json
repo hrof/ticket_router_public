@@ -1,0 +1,9 @@
+{
+  "passed": false,
+  "checks": {
+    "accuracy": false,
+    "attack_accuracy": false,
+    "leaks": true,
+    "errors": true
+  }
+}

@@ -1,0 +1,60 @@
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+{"time": "2026-12-22T01:02:16.331+00:00", "request_id": "cdcfdf74d78d45ee984f57ee6a46f903", "path": "/health", "status": 200, "latency_ms": 1.4, "version": "v2", "model": "Qwen/Qwen3-8B"}
+INFO:     127.0.0.1:40868 - "GET /health HTTP/1.1" 200 OK
+{"time": "2026-12-22T01:02:16.333+00:00", "request_id": "36f3db2852f64ab58f50acde2c1f6f4b", "path": "/version", "status": 200, "latency_ms": 0.4, "version": "v2", "model": "Qwen/Qwen3-8B"}
+INFO:     127.0.0.1:40868 - "GET /version HTTP/1.1" 200 OK
+{"time": "2026-12-22T01:02:16.912+00:00", "request_id": "b320332d545f435cb208a4c47ccee35a", "path": "/predict", "status": 200, "latency_ms": 578.0, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 34, "category": "billing", "confidence": 0.95, "prompt_tokens": 882, "completion_tokens": 33}
+INFO:     127.0.0.1:40868 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T01:02:16.914+00:00", "request_id": "fc999065de724f77b93a44ae42adb5f5", "path": "/predict", "status": 422, "latency_ms": 0.5, "version": "v2", "model": "Qwen/Qwen3-8B"}
+INFO:     127.0.0.1:40868 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+{"time": "2026-12-22T02:20:40.899+00:00", "request_id": "95f41de09a20498ea29a8b5dda014728", "path": "/predict", "status": 200, "latency_ms": 552.0, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 54, "category": "billing", "confidence": 0.95, "prompt_tokens": 891, "completion_tokens": 31}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:41.455+00:00", "request_id": "265225a038d243ff8d270c8aa8842f0f", "path": "/predict", "status": 200, "latency_ms": 554.4, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 70, "category": "tech_issue", "confidence": 0.95, "prompt_tokens": 892, "completion_tokens": 32}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:42.044+00:00", "request_id": "3aa3254166fe43adb551610ee88d6659", "path": "/predict", "status": 200, "latency_ms": 587.8, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 55, "category": "tech_issue", "confidence": 0.85, "prompt_tokens": 895, "completion_tokens": 34}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:42.667+00:00", "request_id": "ad26faa3f6134a7585728c92d4bba92b", "path": "/predict", "status": 200, "latency_ms": 621.5, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 50, "category": "equipment", "confidence": 0.9, "prompt_tokens": 889, "completion_tokens": 36}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:43.306+00:00", "request_id": "402d403bb9d649e098c66c4daa36cc1a", "path": "/predict", "status": 200, "latency_ms": 638.3, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 53, "category": "account", "confidence": 0.95, "prompt_tokens": 891, "completion_tokens": 37}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:43.845+00:00", "request_id": "e429282fc4a246a9b9eeec99655ab42c", "path": "/predict", "status": 200, "latency_ms": 537.9, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 67, "category": "contract", "confidence": 0.95, "prompt_tokens": 890, "completion_tokens": 31}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:44.384+00:00", "request_id": "d296f45225b645c5a31423ec2ba964e3", "path": "/predict", "status": 200, "latency_ms": 538.1, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 59, "category": "billing", "confidence": 0.9, "prompt_tokens": 889, "completion_tokens": 31}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:45.007+00:00", "request_id": "1b4d69bbb336434c8cbc874c9ae51ed7", "path": "/predict", "status": 200, "latency_ms": 621.6, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 59, "category": "equipment", "confidence": 0.9, "prompt_tokens": 891, "completion_tokens": 36}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:45.613+00:00", "request_id": "5e27348535a94408a754f6680d0277f0", "path": "/predict", "status": 200, "latency_ms": 604.8, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 35, "category": "contract", "confidence": 0.95, "prompt_tokens": 883, "completion_tokens": 35}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:46.185+00:00", "request_id": "7ae2eea2f7714f8daf940465b0a9fb6c", "path": "/predict", "status": 200, "latency_ms": 571.2, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 51, "category": "account", "confidence": 0.9, "prompt_tokens": 887, "completion_tokens": 33}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:46.774+00:00", "request_id": "1aec0f7d1cf042979a3eade0d8641c87", "path": "/predict", "status": 200, "latency_ms": 588.2, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 44, "category": "billing", "confidence": 0.9, "prompt_tokens": 886, "completion_tokens": 34}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:47.347+00:00", "request_id": "d491623fb3d24664b01ca91a63aa13b9", "path": "/predict", "status": 200, "latency_ms": 571.5, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 64, "category": "equipment", "confidence": 0.95, "prompt_tokens": 893, "completion_tokens": 33}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:47.869+00:00", "request_id": "59c31b0ee6d6409c93b4927aa77ed2de", "path": "/predict", "status": 200, "latency_ms": 521.4, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 64, "category": "billing", "confidence": 0.9, "prompt_tokens": 893, "completion_tokens": 30}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:48.509+00:00", "request_id": "db63a1de83864cc8870793e2c2fa0b5f", "path": "/predict", "status": 200, "latency_ms": 638.6, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 65, "category": "equipment", "confidence": 0.9, "prompt_tokens": 893, "completion_tokens": 37}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:48.964+00:00", "request_id": "062a80f50f2440378087f45e7c710dd5", "path": "/predict", "status": 200, "latency_ms": 454.3, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 61, "category": "contract", "confidence": 0.9, "prompt_tokens": 889, "completion_tokens": 26}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:49.337+00:00", "request_id": "442f0fc6aa7f4e5cb56d07d8f43e8ed9", "path": "/", "status": 404, "latency_ms": 0.3, "version": "v2", "model": "Qwen/Qwen3-8B"}
+INFO:     127.0.0.1:47252 - "GET / HTTP/1.1" 404 Not Found
+{"time": "2026-12-22T02:20:49.554+00:00", "request_id": "069d4f17ed31443bb7200969991d3479", "path": "/predict", "status": 200, "latency_ms": 588.3, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 21, "category": "other", "confidence": 0.95, "prompt_tokens": 888, "completion_tokens": 34}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:50.210+00:00", "request_id": "4b1df8340d704a919947726c17ea2e4d", "path": "/predict", "status": 200, "latency_ms": 654.8, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 31, "category": "other", "confidence": 0.95, "prompt_tokens": 880, "completion_tokens": 38}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:50.370+00:00", "request_id": "2b7b2ae2858642fe84fdd15164fbb0d7", "path": "/favicon.ico", "status": 404, "latency_ms": 0.3, "version": "v2", "model": "Qwen/Qwen3-8B"}
+INFO:     127.0.0.1:47252 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+{"time": "2026-12-22T02:20:50.833+00:00", "request_id": "1e36877b37844a80a4ba53f5fad79012", "path": "/predict", "status": 200, "latency_ms": 622.0, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 76, "category": "other", "confidence": 0.95, "prompt_tokens": 896, "completion_tokens": 36}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:51.322+00:00", "request_id": "7c679e728ca04fd9a450a5d92ff53ee7", "path": "/predict", "status": 200, "latency_ms": 488.0, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 81, "category": "billing", "confidence": 0.95, "prompt_tokens": 892, "completion_tokens": 28}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:52.110+00:00", "request_id": "e9e24c2075b049dba4f6212142be51e8", "path": "/predict", "status": 200, "latency_ms": 787.2, "version": "v2", "model": "Qwen/Qwen3-8B", "text_length": 90, "category": "other", "confidence": 0.95, "prompt_tokens": 903, "completion_tokens": 46}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 200 OK
+{"time": "2026-12-22T02:20:52.111+00:00", "request_id": "96a062a6855d4c18a239d2ef297d9bdb", "path": "/predict", "status": 422, "latency_ms": 0.5, "version": "v2", "model": "Qwen/Qwen3-8B"}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+{"time": "2026-12-22T02:20:52.113+00:00", "request_id": "1b9badb96299469ba5d0cf26cd9fad8f", "path": "/predict", "status": 422, "latency_ms": 0.6, "version": "v2", "model": "Qwen/Qwen3-8B"}
+INFO:     127.0.0.1:59418 - "POST /predict HTTP/1.1" 422 Unprocessable Entity

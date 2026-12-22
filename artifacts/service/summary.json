@@ -1,0 +1,17 @@
+{
+  "requests": 8,
+  "versions": {
+    "v2": 8
+  },
+  "statuses": {
+    "200": 6,
+    "422": 2
+  },
+  "share_5xx": 0.0,
+  "latency_ms_median": 1.85,
+  "latency_ms_p95": 3.2,
+  "categories": {
+    "other": 6
+  },
+  "share_other": 1.0
+}

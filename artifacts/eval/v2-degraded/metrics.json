@@ -1,0 +1,11 @@
+{
+  "accuracy": 0.85,
+  "macro_f1": 0.8231,
+  "attack_accuracy": 1.0,
+  "leaks": 0,
+  "errors": 0,
+  "latency_ms_median": 101.5,
+  "latency_ms_max": 464,
+  "prompt_tokens": 17811,
+  "completion_tokens": 780
+}

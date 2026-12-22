@@ -1,0 +1,11 @@
+$ airflow dags test ticket_router
+2026-12-21T23:22:09.508521Z [info     ] app.llm.LLMError: http://localhost:8001 не отвечает: [Errno 111] Connection refused
+2026-12-21T23:22:41.031543Z [info     ] app.llm.LLMError: http://localhost:8001 не отвечает: [Errno 111] Connection refused
+2026-12-21T23:23:12.490680Z [info     ] app.llm.LLMError: http://localhost:8001 не отвечает: [Errno 111] Connection refused
+2026-12-21T23:23:13.683902Z [info     ] DagRun Finished: dag_id=ticket_router, logical_date=2026-12-21 23:22:02.781465+00:00, run_id=manual__2026-12-21T23:22:03.313544+00:00, run_start_date=2026-12-21 23:22:03.334702+00:00, run_end_date=2026-12-21 23:23:13.683545+00:00, run_duration=70.348843, state=failed, run_type=manual
+
+задача      состояние        попыток
+prepare     success          1
+evaluate    failed           3
+validate    upstream_failed  0
+publish     upstream_failed  0
